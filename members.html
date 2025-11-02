@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Group Members | Our Team</title>
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      display: block;
+      padding: 15px 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: #007bff;
+      border-bottom: 2px solid #007bff;
+    }
+
+    /* Members Section */
+    #members {
+      padding: 80px 0;
+      background-color: #fff;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-weight: 700;
+      font-size: 2.5rem;
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: #666;
+      font-size: 1rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .team-member {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+      text-align: center;
+      padding-bottom: 25px;
+    }
+
+    .team-member:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 6px 25px rgba(0, 123, 255, 0.2);
+    }
+
+    .team-member img {
+      width: 100%;
+      height: 300px; /* taller for better head visibility */
+      object-fit: cover;
+      object-position: top; /* shows more of the head area */
+      border-bottom: 3px solid #007bff;
+    }
+
+    .member-info {
+      padding: 20px;
+    }
+
+    .member-info h4 {
+      font-weight: 600;
+      color: #007bff;
+      margin-bottom: 5px;
+    }
+
+    .member-info span {
+      display: block;
+      font-size: 0.95rem;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .member-info p {
+      font-size: 0.9rem;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      background: #212529;
+      color: #ddd;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+
+    footer a {
+      color: #0d6efd;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="members.html" class="active">Members</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Members Section -->
+  <section id="members" class="members section">
+    <div class="container">
+      <!-- Section Title -->
+      <div class="section-title">
+        <h2>Our Team Members</h2>
+        <p>Meet the passionate individuals who make our group creative, strong, and innovative.</p>
+      </div>
+
+      <div class="row justify-content-center gy-4">
+        <!-- Member 1 -->
+        <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+          <div class="team-member">
+            <img src="assets/img/member3.jpeg" alt="Namulindwa Sharifah">
+            <div class="member-info">
+              <h4>Namulindwa Sharifah</h4>
+              <span>Frontend Developer</span>
+              <p>Sharifah specializes in crafting elegant and responsive user interfaces, ensuring every project is visually appealing and intuitive.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Member 2 -->
+        <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+          <div class="team-member">
+            <img src="assets/img/member2.jpeg" alt="Kisakye Deborah">
+            <div class="member-info">
+              <h4>Kisakye Deborah</h4>
+              <span>Project Manager</span>
+              <p>Deborah coordinates our tasks, ensuring smooth communication and timely delivery of every project milestone with excellent organization.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Member 3 -->
+        <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+          <div class="team-member">
+            <img src="assets/img/member1.jpeg" alt="Nakazibwe Doreen">
+            <div class="member-info">
+              <h4>Nakazibwe Doreen</h4>
+              <span>Backend Developer</span>
+              <p>Doreen focuses on building efficient, secure, and scalable systems, making sure everything works perfectly behind the scenes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Our Group | Designed by <a href="#">Bliss Alexus & Team</a></p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

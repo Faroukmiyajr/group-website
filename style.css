@@ -1,0 +1,186 @@
+/* Global Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    margin: 0 15px;
+}
+nav ul li a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+nav ul li a:hover,
+nav ul li a.active {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+}
+
+/* Masthead */
+.masthead {
+    background: #007bff;
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px;
+}
+.masthead h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.masthead p {
+    font-size: 1.2rem;
+}
+
+/* Sections */
+section {
+    padding: 80px 20px;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.section-title h2 {
+    color: #007bff;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+.section-title p {
+    color: #666;
+    font-size: 1rem;
+}
+
+/* Two Columns */
+.row-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.row-columns .col {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+table, th, td {
+    border: 1px solid #ddd;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background: #007bff;
+    color: #fff;
+}
+
+/* Team Members */
+.team-member {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    margin-bottom: 20px;
+}
+.team-member img {
+    width: 100%;
+    height: auto;
+}
+.member-info {
+    padding: 15px;
+}
+.member-info h4 {
+    color: #007bff;
+    margin: 5px 0;
+}
+.member-info span {
+    color: #666;
+    display: block;
+    margin-bottom: 10px;
+}
+.member-info p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Gallery */
+.gallery img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Contact Form */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+form input[type="submit"] {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+form input[type="submit"]:hover {
+    background: #0056b3;
+}
+
+/* Footer */
+footer {
+    background: #212529;
+    color: #ddd;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 0.9rem;
+}
+footer a {
+    color: #0d6efd;
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .row-columns { flex-direction: column; }
+    .gallery img { width: 100%; max-width: 100%; }
+}

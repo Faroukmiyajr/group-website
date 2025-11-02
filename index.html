@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Group | Home</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #007bff;
+            --secondary-color: #6c757d;
+            --dark-color: #212529;
+            --light-bg: #ffffff;
+            --section-bg: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--section-bg);
+            color: var(--dark-color);
+            line-height: 1.7; /* Better readability */
+        }
+
+        /* --- Navbar --- */
+        nav { 
+            position: sticky;
+            top: 0;
+            z-index: 1000; 
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            background: var(--light-bg);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        nav ul li { margin: 0 20px; }
+        nav ul li a {
+            display: block;
+            padding: 18px 0; 
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 600;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        nav ul li a:hover, nav ul li a.active { 
+            color: var(--primary-color);
+            
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        /* --- Masthead (Header) --- */
+        header {
+            text-align: center;
+            background: var(--primary-color);
+            color: var(--light-bg);
+            padding: 120px 20px 80px; 
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        header h1 { 
+            font-size: 3.5rem; 
+            font-weight: 800; 
+            margin-bottom: 15px;
+        }
+        header p { 
+            font-size: 1.3rem; 
+            max-width: 700px; 
+            margin: 0 auto; 
+            opacity: 0.9;
+        }
+
+        /* --- Main Content Sections --- */
+        main { padding-top: 50px; }
+        section { padding: 40px 0; max-width: 1200px; margin: 0 auto; }
+        section h2 { 
+            font-size: 2.2rem; 
+            color: var(--primary-color); 
+            font-weight: 700;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #e9ecef; 
+            padding-bottom: 10px;
+        }
+
+        /* --- Two Columns --- */
+        .two-columns { 
+            display: flex; 
+            gap: 50px; 
+            align-items: center; 
+            padding: 50px 20px; 
+            background-color: var(--light-bg);
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+            margin-bottom: 40px;
+        }
+        .two-columns section { flex: 1; padding: 0; min-width: 40%; } 
+        .two-columns img { 
+            width: 100%; 
+            max-width: 400px; 
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border-radius: 12px; 
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .two-columns img:hover { 
+            transform: scale(1.02); 
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        /* --- Table --- */
+        .data-table { 
+            background-color: var(--light-bg);
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden; 
+        }
+        .data-table th, .data-table td { 
+            border: none; 
+            border-bottom: 1px solid #e9ecef; 
+            padding: 15px; 
+            text-align: left; 
+        }
+        .data-table th { 
+            background-color: var(--primary-color); 
+            color: var(--light-bg); 
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        .data-table tr:last-child td { border-bottom: none; }
+        .data-table tr:hover { 
+            background-color: #f1f1f1; 
+            cursor: pointer;
+        }
+
+        /* --- External Link --- */
+        .external-link { 
+            text-align: center; 
+            padding-bottom: 50px;
+        }
+        .external-link p { font-size: 1.1rem; }
+        .external-link a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+        .external-link a:hover { color: #0056b3; text-decoration: underline; }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            background: var(--dark-color);
+            color: #ddd;
+            padding: 25px;
+            font-size: 0.9rem;
+        }
+        footer a { color: #4da6ff; text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+
+        /* --- Responsive Design --- */
+        @media(max-width:992px) {
+            header h1 { font-size: 2.5rem; }
+            header p { font-size: 1.1rem; }
+            .two-columns { flex-direction: column; }
+            .two-columns section { min-width: 100%; }
+        }
+        @media(max-width:768px){
+            nav ul { flex-wrap: wrap; }
+            nav ul li { margin: 0 10px; }
+            nav ul li a { padding: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="members.html">Members</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Welcome to Our Group </h1>
+        <p>Meet our amazing team, explore our projects, and learn how we innovate together!</p>
+    </header>
+
+    <main>
+        <div class="two-columns container">
+            <section>
+                <h2>Who We Are</h2>
+                <p>We are a highly passionate and collaborative team of students specializing in software development and project management. Our goal is to transcend academic requirements by building meaningful, innovative, and user-centric technology solutions.</p>
+                <p>We operate on the principles of integrity, clear communication, and continuous learning. Every member brings a unique and essential skill set, ensuring our projects are well-rounded, robust, and delivered to the highest standards.</p>
+                <p>Click below to see the talented individuals behind our success!</p>
+                <a href="members.html" class="btn btn-primary mt-3 px-4 py-2" style="font-weight: 600;">
+                    Meet the Team <i class="bi bi-arrow-right"></i>
+                </a>
+            </section>
+            <section>
+                <img src="assets/img/member1.jpeg" alt="Team Member Working">
+            </section>
+        </div>
+        
+        <section class="container">
+            <h2>Group Member Details</h2>
+            <div class="data-table table-responsive">
+                <table class="table align-middle">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Student No.</th>
+                            <th>Registration No.</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Namulindwa Sharifah</td><td>2300714854</td><td>23/U/14854/PS</td></tr>
+                        <tr><td>Kisakye Deborah</td><td>2300710005</td><td>23/U/10005/EVE</td></tr>
+                        <tr><td>Nakazibwe Doreen</td><td>2300713644</td><td>23/U/13644/EVE</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="external-link">
+            <p>For more insights on modern web development practices, we recommend checking out an external resource:</p>
+            <p><a href="https://developer.mozilla.org/en-US/" target="_blank">
+                Mozilla Developer Network (MDN) Documentation <i class="bi bi-box-arrow-up-right"></i>
+            </a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Our Group | Designed by Bliss Alexus & Team | <a href="contact.html">Contact</a></p>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
